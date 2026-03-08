@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array</title>
+    <style>
+        body{
+            background-color: darkorchid;
+            color: bisque;
+        }
+    </style>
+</head>
+<body>
+    <h1>Array Join And Pop</h1>
+    <div id="res1"></div>
+    <div id="res2"></div>
+    <div id="res1"></div>
+    <script>
+        var fruits=["Mango","Kiwi","Watermelon","Orange","Jackfruit","Apple","Banana"]
+        document.getElementById("res1").innerHTML="The Orignal Array <br>" + fruits
+        document.getElementById("res2").innerHTML = "After Joining <br>" + fruits.join("*")
+      fruits.pop()
+      document.getElementById("res3").innerHTML = "After Popping <br>" + fruits
+    </script>
+</body>
+</html>
